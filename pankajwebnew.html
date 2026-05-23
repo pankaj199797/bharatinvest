@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BharatInvest - Learn Investing in Simple Terms</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2 font-bold text-xl text-slate-900">
+                <span class="text-emerald-500 text-2xl">📈</span>
+                <span>Bharat<span class="text-emerald-600">Invest</span></span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="bg-slate-100 p-1 rounded-lg text-xs font-semibold flex space-x-1">
+                    <button id="btn-en" onclick="changeLanguage('en')" class="px-3 py-1.5 rounded-md bg-white shadow-sm text-slate-800 cursor-pointer">English</button>
+                    <button id="btn-hi" onclick="changeLanguage('hi')" class="px-3 py-1.5 rounded-md text-slate-500 hover:text-slate-800 cursor-pointer">हिंदी</button>
+                </div>
+                <a href="#module-1" id="nav-cta" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition hidden sm:block">
+                    Start Learning Free
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-slate-900 text-white py-24 px-4 overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-emerald-600/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span id="hero-tag" class="bg-emerald-500/10 text-emerald-400 text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full border border-emerald-500/20">
+                🇮🇳 Safe & Simple Financial Education
+            </span>
+            
+            <h1 id="hero-title" class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mt-6 leading-tight">
+                Grow Your Savings With <br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">
+                    India's Growth Story
+                </span>
+            </h1>
+            
+            <p id="hero-desc" class="mt-6 text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                Learn how the share market works in plain, simple language. No confusing finance jargon, no hidden charges. Just 100% honest wealth creation strategies.
+            </p>
+            
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#m1-box" id="btn-read-m1" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold px-8 py-4 rounded-xl text-lg transition shadow-lg shadow-emerald-500/20 text-center block">
+                    Read All Modules ➔
+                </a>
+                <a href="#calculator" id="btn-try-calc" class="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-white font-semibold px-8 py-4 rounded-xl text-lg border border-slate-700 transition text-center block">
+                    Try Wealth Calculator
+                </a>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-slate-800 flex flex-wrap justify-center items-center gap-6 sm:gap-10 text-xs font-medium text-slate-400">
+                <span id="badge-1">🛡️ No False Promises</span>
+                <span id="badge-2">📚 Made for Beginners</span>
+                <span id="badge-3">🇮🇳 Completely Vernacular</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="module-1" class="py-20 px-4 bg-slate-50 border-b border-slate-200 scroll-mt-24">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <h2 id="roadmap-title" class="text-3xl font-bold text-slate-900 tracking-tight">Your 3-Step Journey to Wealth</h2>
+                <p id="roadmap-desc" class="mt-2 text-slate-600">We broke down the entire Indian financial system into three simple milestones.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <a href="#m1-box" class="bg-white p-6 rounded-xl border border-emerald-500 hover:border-emerald-600 shadow-sm block transition">
+                    <span id="step1-tag" class="bg-emerald-500 text-slate-950 font-bold text-xs px-3 py-1 rounded-full uppercase inline-block mb-2">Module 1</span>
+                    <h3 id="step1-title" class="text-xl font-bold text-slate-950 mb-2">The Mindset 🧠</h3>
+                    <p id="step1-desc" class="text-sm text-slate-600 leading-relaxed">What is a share? Learn how buying shares makes you a partner in India's top businesses.</p>
+                </a>
+                <a href="#m2-box" class="bg-white p-6 rounded-xl border border-slate-200 hover:border-emerald-500 shadow-sm block transition">
+                    <span id="step2-tag" class="bg-slate-700 text-white font-bold text-xs px-3 py-1 rounded-full uppercase inline-block mb-2">Module 2</span>
+                    <h3 id="step2-title" class="text-xl font-bold text-slate-950 mb-2">The Machinery ⚙️</h3>
+                    <p id="step2-desc" class="text-sm text-slate-600 leading-relaxed">Understand Bank accounts, Trading accounts, and Demat accounts via a simple locker analogy.</p>
+                </a>
+                <a href="#m3-box" class="bg-white p-6 rounded-xl border border-slate-200 hover:border-emerald-500 shadow-sm block transition">
+                    <span id="step3-tag" class="bg-slate-700 text-white font-bold text-xs px-3 py-1 rounded-full uppercase inline-block mb-2">Module 3</span>
+                    <h3 id="step3-title" class="text-xl font-bold text-slate-950 mb-2">The Action 🚀</h3>
+                    <p id="step3-desc" class="text-sm text-slate-600 leading-relaxed">How to pick stable companies for the long term and aggressively avoid dangerous tips or online scams.</p>
+                </a>
+            </div>
+
+            <div class="space-y-12 max-w-4xl mx-auto">
+                
+                <div id="m1-box" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm scroll-mt-24">
+                    <span id="lbl-m1-header" class="text-xs font-bold text-emerald-600 uppercase tracking-wide block mb-2">📖 Module 1</span>
+                    <h3 id="story-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mb-6">What is a Share? (The Mithai Shop Story)</h3>
+                    <div id="story-body" class="prose prose-slate max-w-none text-slate-700 space-y-6 leading-relaxed">
+                        <p>Imagine your neighbor, <strong>Rameshji</strong>, opens a beautiful <em>Mithai</em> (sweet) shop in your hometown. The shop is an instant hit—everyone loves his laddoos. Rameshji wants to expand his business and open 5 more shops across the state, but he needs <strong>₹10 Lakhs</strong> to buy machinery and lease land. He doesn't want to take an expensive, high-interest bank loan.</p>
+                        <p>Instead, he comes to the neighborhood and says: <em>"I have divided my business ownership into 1,000 equal pieces (shares). Each piece costs ₹1,000. If you buy 1 piece, you own 1/1,000th of my sweet shop."</em></p>
+                        <p>You decide to buy <strong>5 pieces</strong> for ₹5,000. You are now officially a <strong>Shareholder</strong>—a part-owner of Rameshji's business!</p>
+                        
+                        <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg my-6">
+                            <h4 class="font-bold text-emerald-950 mb-1">💡 How do you make money here?</h4>
+                            <ul class="list-disc list-inside space-y-2 text-sm text-emerald-900">
+                                <li><strong>Profit Sharing (Dividends):</strong> At the end of the year, the new shops make excellent profits. Rameshji splits those earnings and sends a cash profit share directly to your bank account based on your 5 pieces.</li>
+                                <li><strong>Growth in Value (Capital Appreciation):</strong> After 5 years, each piece is now worth ₹3,000 instead of ₹1,000 because the business is booming. Your ₹5,000 investment is now worth ₹15,000!</li>
+                            </ul>
+                        </div>
+
+                        <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">The Hidden Thief Called "Inflation" (महंगाई)</h4>
+                        <p>Most families keep cash locked at home, thinking it is safe. But money left idle actually loses value every single day due to inflation. Think of a bicycle tyre with a tiny puncture—the air leaks slowly out. In 2010, a kg of rice cost ₹30; today it costs ₹70+. If you kept ₹100 under your mattress since 2010, it is still ₹100, but it buys far less food today. To build wealth, your money must grow faster than inflation (~6% per year).</p>
+
+                        <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">Investing vs. Gambling</h4>
+                        <p>Investing in the stock market is not gambling or a lottery ticket. When you buy a share of a company like Tata Motors or Reliance, you legally own a tiny fraction of their real factories, machinery, and profits. As India develops and these businesses sell more goods, your piece of ownership grows steadily right alongside the nation.</p>
+                    </div>
+                </div>
+
+                <div id="m2-box" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm scroll-mt-24">
+                    <span id="lbl-m2-header" class="text-xs font-bold text-emerald-600 uppercase tracking-wide block mb-2">📖 Module 2</span>
+                    <h3 id="m2-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mb-6">The Machinery: How to Invest Directly</h3>
+                    <div id="m2-body" class="prose prose-slate max-w-none text-slate-700 space-y-6 leading-relaxed">
+                        <p>To buy a share directly in India without expensive agents, you just need 3 digital links connected in a straight line. Think of it like a pipeline to transfer water:</p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">1. Bank Account</h4>
+                                <p class="text-xs text-slate-600">Your physical vault. This holds your regular hard-earned cash savings.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">2. Trading Account</h4>
+                                <p class="text-xs text-slate-600">Your digital shopping cart inside an app used to place buy/sell orders in the market.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">3. Demat Account</h4>
+                                <p class="text-xs text-slate-600">Your safe digital locker. This securely stores your bought shares electronically.</p>
+                            </div>
+                        </div>
+
+                        <p>The <strong>Demat Account</strong> (Dematerialized) is managed securely by government-regulated central depositories (NSDL/CDSL). Even if the mobile app you used to purchase the stock shuts down tomorrow, your shares remain permanently safe inside your government locker linked directly to your PAN card.</p>
+
+                        <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">The 4-Step Online Account Opening Guide (KYC)</h4>
+                        <ol class="list-decimal list-inside space-y-3 text-slate-700">
+                            <li><strong>Gather Documents:</strong> Keep your PAN Card, Aadhaar Card, a Bank Statement/Cancelled Cheque, and your signature written on a blank white piece of paper ready.</li>
+                            <li><strong>Choose an App:</strong> Download a widely trusted, SEBI-registered app (like Groww, Zerodha, or Angel One) from the official Play Store/App Store.</li>
+                            <li><strong>Digital Verification:</strong> Fill in your details, take a clear selfie to prove identity, link your bank using IFSC, and sign digitally using the secure OTP sent to your Aadhaar-linked phone number.</li>
+                            <li><strong>Test Purchase:</strong> Add a small amount (like ₹100) via UPI, search for a stable household company, and buy your very first share to experience the process.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div id="m3-box" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm scroll-mt-24">
+                    <span id="lbl-m3-header" class="text-xs font-bold text-emerald-600 uppercase tracking-wide block mb-2">📖 Module 3</span>
+                    <h3 id="m3-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mb-6">The Action: Safe Investing & Avoiding Scams</h3>
+                    <div id="m3-body" class="prose prose-slate max-w-none text-slate-700 space-y-4 leading-relaxed">
+                        <p>The golden rule of investing is simple: <strong>Protect your hard-earned money first.</strong> Follow these simple principles to build long-term wealth safely:</p>
+                        <ul class="list-disc list-inside space-y-2 text-slate-700">
+                            <li><strong class="text-slate-950">Invest in what you use:</strong> Stick to India's top companies (Large-Caps) that run the nation's banking, electricity, vehicles, and daily food items. They form the backbone of the economy.</li>
+                            <li><strong class="text-slate-950">Say NO to stock tips:</strong> Never buy stocks based on WhatsApp groups, Telegram channels, or random YouTube videos promising to double your money. These are dangerous traps.</li>
+                            <li><strong class="text-slate-950">The power of patience:</strong> True wealth isn't created in days or weeks. It builds up when you invest regular small amounts over 5, 10, or 15 years through the power of compounding.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-10 pt-6 border-t border-slate-100 flex justify-between items-center flex-wrap gap-4">
+                    <p id="story-footer-text" class="text-sm text-slate-500">Ready to test the math behind this growth?</p>
+                    <a href="#calculator" id="story-footer-link" class="inline-flex items-center space-x-1 font-semibold text-emerald-600 hover:text-emerald-700 transition">
+                        <span>Go to Wealth Calculator ➔</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="pt-24 pb-96 px-4 bg-white scroll-mt-24">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center max-w-xl mx-auto mb-12">
+                <h2 id="calc-title" class="text-3xl font-bold text-slate-900 tracking-tight">See the Power of Small Investments</h2>
+                <p id="calc-desc" class="mt-2 text-slate-600">You don't need lakhs to start. See how investing a small amount consistently every month creates massive long-term wealth.</p>
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-10 grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="space-y-8">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label id="lbl-monthly" class="font-semibold text-slate-700">Monthly Investment</label>
+                            <span class="text-lg font-bold text-emerald-600">₹<span id="amountLabel">5,000</span></span>
+                        </div>
+                        <input type="range" id="monthlyAmt" min="500" max="100000" step="500" value="5000" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-500">
+                        <div class="flex justify-between text-xs text-slate-400 mt-1">
+                            <span>₹500</span>
+                            <span>₹1,00,000</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label id="lbl-period" class="font-semibold text-slate-700">Time Period</label>
+                            <span class="text-lg font-bold text-emerald-600"><span id="yearsLabel">20</span> <span id="lbl-years-unit">Years</span></span>
+                        </div>
+                        <input type="range" id="years" min="1" max="50" step="1" value="20" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-500">
+                        <div class="flex justify-between text-xs text-slate-400 mt-1">
+                            <span>1 Year</span>
+                            <span>50 Years</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label id="lbl-returns" class="font-semibold text-slate-700">Expected Return (Per Year)</label>
+                            <span class="text-lg font-bold text-emerald-600"><span id="returnLabel">12</span>%</span>
+                        </div>
+                        <input type="range" id="returnRate" min="5" max="20" step="0.5" value="12" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-500">
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-xl p-6 text-white flex flex-col justify-between shadow-xl">
+                    <div class="space-y-6">
+                        <div>
+                            <p id="out-saved" class="text-xs font-semibold uppercase tracking-wider text-slate-400">Total Money Saved</p>
+                            <p class="text-2xl font-bold text-slate-200"><span id="investedOut">0</span></p>
+                        </div>
+                        <div>
+                            <p id="out-gained" class="text-xs font-semibold uppercase tracking-wider text-slate-400">Estimated Wealth Gained</p>
+                            <p class="text-2xl font-bold text-emerald-400">+ <span id="gainedOut">0</span></p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800">
+                            <p id="out-total" class="text-xs font-semibold uppercase tracking-wider text-slate-400">Total Future Wealth</p>
+                            <p class="text-4xl font-extrabold text-white mt-1"><span id="totalOut">0</span></p>
+                        </div>
+                    </div>
+                    <p id="calc-tip" class="text-xs text-slate-400 leading-relaxed mt-6 italic">
+                        💡 Notice how over time, your Wealth Gained becomes larger than the actual cash you saved. That is compounding at work!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const translations = {
+            en: {
+                navCta: "Start Learning Free",
+                heroTag: "🇮🇳 Safe & Simple Financial Education",
+                heroTitle: "Grow Your Savings With <br class='hidden sm:inline'> <span class='text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300'>India's Growth Story</span>",
+                heroDesc: "Learn how the share market works in plain, simple language. No confusing finance jargon, no hidden charges. Just 100% honest wealth creation strategies.",
+                btnReadM1: "Read All Modules ➔",
+                btnTryCalc: "Try Wealth Calculator",
+                badge1: "🛡️ No False Promises", badge2: "📚 Made for Beginners", badge3: "🇮🇳 Completely Vernacular",
+                roadmapTitle: "Your 3-Step Journey to Wealth",
+                roadmapDesc: "We broke down the entire Indian financial system into three simple milestones.",
+                step1Tag: "Module 1", step1Title: "The Mindset 🧠", step1Desc: "What is a share? Learn how buying shares makes you a partner in India's top businesses.",
+                step2Tag: "Module 2", step2Title: "The Machinery ⚙️", step2Desc: "Understand Bank accounts, Trading accounts, and Demat accounts via a simple locker analogy.",
+                step3Tag: "Module 3", step3Title: "The Action 🚀", step3Desc: "How to pick stable companies for the long term and aggressively avoid dangerous tips or online scams.",
+                lblM1Header: "📖 Module 1",
+                storyTitle: "What is a Share? (The Mithai Shop Story)",
+                storyBody: `<p>Imagine your neighbor, <strong>Rameshji</strong>, opens a beautiful <em>Mithai</em> (sweet) shop in your hometown. The shop is an instant hit—everyone loves his laddoos. Rameshji wants to expand his business and open 5 more shops across the state, but he needs <strong>₹10 Lakhs</strong> to buy machinery and lease land. He doesn't want to take an expensive, high-interest bank loan.</p>
+                            <p>Instead, he comes to the neighborhood and says: <em>"I have divided my business ownership into 1,000 equal pieces (shares). Each piece costs ₹1,000. If you buy 1 piece, you own 1/1,000th of my sweet shop."</em></p>
+                            <p>You decide to buy <strong>5 pieces</strong> for ₹5,000. You are now officially a <strong>Shareholder</strong>—a part-owner of Rameshji's business!</p>
+                            <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg my-4">
+                                <h4 class="font-bold text-emerald-950 mb-1">💡 How do you make money here?</h4>
+                                <ul class="list-disc list-inside space-y-1 text-sm text-emerald-900">
+                                    <li><strong>Profit Sharing (Dividends):</strong> At the end of the year, the new shops make excellent profits. Rameshji splits those earnings and sends a cash profit share directly to your bank account.</li>
+                                    <li><strong>Growth in Value (Capital Appreciation):</strong> After 5 years, each piece is now worth ₹3,000 instead of ₹1,000 because the business is booming. Your ₹5,000 investment is now worth ₹15,000!</li>
+                                </ul>
+                            </div>
+                            <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">The Hidden Thief Called "Inflation" (महंगाई)</h4>
+                            <p>Most families keep cash locked at home, thinking it is safe. But money left idle actually loses value every single day due to inflation. Think of a bicycle tyre with a tiny puncture—the air leaks slowly out. In 2010, a kg of rice cost ₹30; today it costs ₹70+. If you kept ₹100 under your mattress since 2010, it is still ₹100, but it buys far less food today. To build wealth, your money must grow faster than inflation (~6% per year).</p>
+                            <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">Investing vs. Gambling</h4>
+                            <p>Investing in the stock market is not gambling or a lottery ticket. When you buy a share of a company like Tata Motors or Reliance, you legally own a tiny fraction of their real factories, machinery, and profits. As India develops and these businesses sell more goods, your piece of ownership grows steadily right alongside the nation.</p>`,
+                lblM2Header: "📖 Module 2",
+                m2Title: "The Machinery: How to Invest Directly",
+                m2Body: `<p>To buy a share directly in India without expensive agents, you just need 3 digital links connected in a straight line. Think of it like a pipeline to transfer water:</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">1. Bank Account</h4>
+                                <p class="text-xs text-slate-600">Your physical vault. This holds your regular hard-earned cash savings.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">2. Trading Account</h4>
+                                <p class="text-xs text-slate-600">Your digital shopping cart inside an app used to place buy/sell orders in the market.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">3. Demat Account</h4>
+                                <p class="text-xs text-slate-600">Your safe digital locker. This securely stores your bought shares electronically.</p>
+                            </div>
+                        </div>
+                        <p>The <strong>Demat Account</strong> (Dematerialized) is managed securely by government-regulated central depositories (NSDL/CDSL). Even if the mobile app you used to purchase the stock shuts down tomorrow, your shares remain permanently safe inside your government locker linked directly to your PAN card.</p>
+                        <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">The 4-Step Online Account Opening Guide (KYC)</h4>
+                        <ol class="list-decimal list-inside space-y-3 text-slate-700">
+                            <li><strong>Gather Documents:</strong> Keep your PAN Card, Aadhaar Card, a Bank Statement/Cancelled Cheque, and your signature written on a blank white piece of paper ready.</li>
+                            <li><strong>Choose an App:</strong> Download a widely trusted, SEBI-registered app (like Groww, Zerodha, or Angel One) from the official Play Store/App Store.</li>
+                            <li><strong>Digital Verification:</strong> Fill in your details, take a clear selfie to prove identity, link your bank using IFSC, and sign digitally using the secure OTP sent to your Aadhaar-linked phone number.</li>
+                            <li><strong>Test Purchase:</strong> Add a small amount (like ₹100) via UPI, search for a stable household company, and buy your very first share to experience the process.</li>
+                        </ol>`,
+                lblM3Header: "📖 Module 3",
+                m3Title: "The Action: Safe Investing & Avoiding Scams",
+                m3Body: `<p>The golden rule of investing is simple: <strong>Protect your hard-earned money first.</strong> Follow these simple principles to build long-term wealth safely:</p>
+                        <ul class="list-disc list-inside space-y-2 text-slate-700">
+                            <li><strong class="text-slate-950">Invest in what you use:</strong> Stick to India's top companies (Large-Caps) that run the nation's banking, electricity, vehicles, and daily food items. They form the backbone of the economy.</li>
+                            <li><strong class="text-slate-950">Say NO to stock tips:</strong> Never buy stocks based on WhatsApp groups, Telegram channels, or random YouTube videos promising to double your money. These are dangerous traps.</li>
+                            <li><strong class="text-slate-950">The power of patience:</strong> True wealth isn't created in days or weeks. It builds up when you invest regular small amounts over 5, 10, or 15 years through the power of compounding.</li>
+                        </ul>`,
+                storyFooterText: "Ready to test the math behind this growth?",
+                storyFooterLink: "Go to Wealth Calculator ➔",
+                calcTitle: "See the Power of Small Investments",
+                calcDesc: "You don't need lakhs to start. See how investing a small amount consistently every month creates massive long-term wealth.",
+                lblMonthly: "Monthly Investment", lblPeriod: "Time Period", lblYearsUnit: "Years", lblReturns: "Expected Return (Per Year)",
+                outSaved: "Total Money Saved", outGained: "Estimated Wealth Gained", outTotal: "Total Future Wealth",
+                calcTip: "💡 Notice how over time, your Wealth Gained becomes larger than the actual cash you saved. That is compounding at work!"
+            },
+            hi: {
+                navCta: "फ्री में सीखें",
+                heroTag: "🇮🇳 सुरक्षित और सरल वित्तीय शिक्षा",
+                heroTitle: "भारत की ग्रोथ स्टोरी के साथ <br class='hidden sm:inline'> <span class='text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300'>अपनी बचत को बढ़ाएं</span>",
+                heroDesc: "शेयर बाजार कैसे काम करता है, इसे बिल्कुल सरल भाषा में समझें। कोई कठिन फाइनेंस शब्द नहीं, कोई छुपा हुआ शुल्क नहीं। केवल सच्ची और सीधी वेल्थ क्रिएशन स्ट्रेटेजीज।",
+                btnReadM1: "सभी मॉड्यूल पढ़ें ➔",
+                btnTryCalc: "वेल्थ कैलकुलेटर चलाएं",
+                badge1: "🛡️ कोई झूठे वादे नहीं", badge2: "📚 शुरुआती लोगों के लिए", badge3: "🇮🇳 पूरी तरह से क्षेत्रीय भाषा",
+                roadmapTitle: "अमीर बनने का आपका 3-स्टेप सफर",
+                roadmapDesc: "हमने पूरे भारतीय वित्तीय तंत्र को तीन आसान पड़ावों में विभाजित किया है।",
+                step1Tag: "मॉड्यूल 1", step1Title: "सही मानसिकता 🧠", step1Desc: "शेयर क्या होता है? जानें कि कैसे शेयर खरीदने से आप भारत की टॉप कंपनियों के कानूनी पार्टनर बनते हैं।",
+                step2Tag: "मॉड्यूल 2", step2Title: "बाजार की मशीनरी ⚙️", step2Desc: "बैंक अकाउंट, ट्रेडिंग अकाउंट और डीमैट अकाउंट के खेल को एक साधारण लॉकर के उदाहरण से समझें।",
+                step3Tag: "मॉड्यूल 3", step3Title: "एक्शन का समय 🚀", step3Desc: "लंबे समय के लिए मजबूत कंपनियों को चुनने का तरीका जानें और खतरनाक टिप्स व ऑनलाइन फ्रॉड से बचें।",
+                lblM1Header: "📖 मॉड्यूल 1",
+                storyTitle: "शेयर क्या होता है? (रमेशजी की मिठाई दुकान की कहानी)",
+                storyBody: `<p>मान लीजिए आपके पड़ोस में <strong>रमेशजी</strong> ने एक शानदार <em>मिठाई</em> की दुकान खोली। उनकी दुकान बहुत प्रसिद्ध हो गई। अब रमेशजी अपने बिजनेस को बढ़ाना चाहते हैं और पूरे राज्य में 5 नई दुकानें खोलना चाहते हैं, जिसके लिए उन्हें <strong>₹10 लाख</strong> की जरूरत है। वे कोई महंगा बैंक लोन नहीं लेना चाहते।</p>
+                            <p>इसके बजाय, वे मोहल्ले में आते हैं और कहते हैं: <em>"मैंने अपनी दुकान की ओनरशिप को 1,000 बराबर टुकड़ों (शेयरों) में बांट दिया है। हर टुकड़े की कीमत ₹1,000 है। यदि आप 1 टुकड़ा खरीदते हैं, तो आप मेरी मिठाई की दुकान के 1/1,000 हिस्से के मालिक बन जाते हैं।"</em></p>
+                            <p>आप ₹5,000 देकर उनके बिजनेस के <strong>5 टुकड़े</strong> खरीद लेते हैं। अब आप कानूनी तौर पर रमेशजी के बिजनेस के <strong>शेयरधारक</strong> (हिस्सेदार) बन चुके हैं!</p>
+                            <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg my-4">
+                                <h4 class="font-bold text-emerald-950 mb-1">💡 आप यहाँ पैसे कैसे कमाते हैं?</h4>
+                                <ul class="list-disc list-inside space-y-2 text-sm text-emerald-900">
+                                    <li><strong>मुनाफे में हिस्सेदारी (डिविडेंड):</strong> साल के अंत में, नई दुकानें बंपर मुनाफा कमाती हैं। रमेशजी उस मुनाफे को सभी हिस्सेदारों में बांटते हैं और आपके 5 टुकड़ों का कैश सीधे आपके बैंक खाते में आ जाता है।</li>
+                                    <li><strong>कीमत में बढ़ोतरी (कैपिटल एप्रिसिएशन):</strong> 5 साल बाद, प्रत्येक टुकड़ा ₹3,000 का हो गया है क्योंकि बिजनेस अब बहुत बड़ा हो चुका है। आपका ₹5,000 का निवेश अब बढ़कर ₹15,000 का हो चुका है!</li>
+                                </ul>
+                            </div>
+                            <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">एक छुपा हुआ चोर जिसका नाम है "महंगाई"</h4>
+                            <p>ज्यादातर भारतीय परिवार कैश घर पर अलमारी में रखते हैं, यह सोचकर कि यह पूरी तरह सुरक्षित है। लेकिन बेकार पड़ा पैसा महंगाई के कारण हर दिन अपनी वैल्यू खोता रहता है। साइकिल के टायर में एक छोटे से पंचर की तरह समझें—हवा धीरे-धीरे निकलती रहती है। 2010 में 1 किलो चावल की कीमत ₹30 थी; आज इसकी कीमत ₹70+ है। अगर आपने 2010 से गद्दे के नीचे ₹100 रखे हैं, तो वह आज भी ₹100 ही है, लेकिन आज उससे बहुत कम सामान खरीदा जा सकता है। दौलत बनाने के लिए आपके पैसे को महंगाई दर (~6% प्रति वर्ष) से अधिक रफ्तार से बढ़ना चाहिए।</p>
+                            <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">निवेश बनाम जुआ</h4>
+                            <p>शेयर बाजार में निवेश करना कोई जुआ या लॉटरी टिकट नहीं है। जब आप टाटा मोटर्स या रिलायंस जैसी कंपनी का शेयर खरीदते हैं, तो आप कानूनी रूप से उनके असली कारखानों, मशीनरी और मुनाफे के एक छोटे से हिस्से के मालिक बन जाते हैं। जैसे-जैसे भारत का विकास होगा और ये कंपनियां अधिक सामान बेचेंगी, आपकी हिस्सेदारी देश की प्रगति के साथ-साथ लगातार बढ़ती जाएगी।</p>`,
+                lblM2Header: "📖 मॉड्यूल 2",
+                m2Title: "मशीनरी: सीधे निवेश कैसे करें?",
+                m2Body: `<p>बिना किसी महंगे एजेंट के सीधे भारत में शेयर खरीदने के लिए, आपको बस एक सीधी रेखा में जुड़े 3 डिजिटल कड़ियों की आवश्यकता होती है। इसे पानी ट्रांसफर करने वाली पाइपलाइन की तरह समझें:</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">1. बैंक अकाउंट</h4>
+                                <p class="text-xs text-slate-600">आपका फिजिकल तिजोरी। इसमें आपकी मेहनत की नियमित कमाई की बचत सुरक्षित रहती है।</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">2. ट्रेडिंग अकाउंट</h4>
+                                <p class="text-xs text-slate-600">मार्केट में शेयर खरीदने या बेचने का ऑर्डर देने के लिए ऐप के अंदर आपकी डिजिटल शॉपिंग कार्ट।</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-slate-900 mb-1">3. डीमैट अकाउंट</h4>
+                                <p class="text-xs text-slate-600">आपका सुरक्षित डिजिटल लॉकर। यह आपके खरीदे गए शेयरों को इलेक्ट्रॉनिक रूप में सुरक्षित रखता है।</p>
+                            </div>
+                        </div>
+                        <p>यह <strong>डीमैट अकाउंट</strong> (डीमैटरियलाइज्ड) पूरी तरह सरकार द्वारा नियंत्रित सेंट्रल डिपॉजिटरीज (NSDL/CDSL) द्वारा सुरक्षित रखा जाता है। अगर वह मोबाइल ऐप जिसके जरिए आपने स्टॉक खरीदा था कल को बंद भी हो जाए, तो भी आपके शेयर आपके पैन कार्ड से लिंक होकर सरकारी लॉकर में हमेशा के लिए 100% सुरक्षित रहेंगे।</p>
+                        <h4 class="text-lg font-bold text-slate-900 mt-6 mb-2">4 आसान स्टेप्स में ऑनलाइन अकाउंट खोलने की कायैसी (KYC)</h4>
+                        <ol class="list-decimal list-inside space-y-3 text-slate-700">
+                            <li><strong>दस्तावेज इकट्ठा करें:</strong> अपना पैन कार्ड, आधार कार्ड, बैंक स्टेटमेंट या कैंसिल्ड चेक, और एक सादे सफेद कागज पर अपने हस्ताक्षर तैयार रखें।</li>
+                            <li><strong>ऐप चुनें:</strong> प्ले स्टोर/ऐप स्टोर से सेबी (SEBI) रजिस्टर्ड और भरोसेमंद ऐप (जैसे Groww, Zerodha, या Angel One) डाउनलोड करें।</li>
+                            <li><strong>डिजिटल वेरिफिकेशन:</strong> अपनी जानकारी भरें, पहचान साबित करने के लिए एक साफ सेल्फी लें, IFSC के जरिए बैंक लिंक करें और आधार से जुड़े फोन नंबर पर आए OTP से डिजिटल साइन करें।</li>
+                            <li><strong>टेस्ट परचेज:</strong> UPI के जरिए ऐप में छोटी रकम (जैसे ₹100) डालें, किसी जानी-मानी मजबूत कंपनी को सर्च करें और प्रक्रिया का अनुभव करने के लिए अपना पहला शेयर खरीदें।</li>
+                        </ol>`,
+                lblM3Header: "📖 मॉड्यूल 3",
+                m3Title: "एक्शन: सुरक्षित निवेश और फ्रॉड से बचाव",
+                m3Body: `<p>निवेश का सबसे पहला और सुनहरा नियम है: <strong>अपनी गाढ़ी कमाई की रक्षा करें।</strong> सुरक्षित तरीके से संपत्ति बनाने के लिए इन नियमों का पालन करें:</p>
+                        <ul class="list-disc list-inside space-y-2 text-slate-700">
+                            <li><strong class="text-slate-950">उन्हीं चीजों में निवेश करें जिन्हें आप समझते हैं:</strong> भारत की सबसे बड़ी कंपनियों (लार्ज-कैप) से शुरुआत करें जो देश के बैंक, बिजली, गाड़ियां और रोजमर्रा का सामान बनाती हैं। ये अर्थव्यवस्था की रीढ़ हैं।</li>
+                            <li><strong class="text-slate-950">स्टॉक टिप्स को कहें 'ना':</strong> व्हाट्सऐप ग्रुप्स, टेलीग्राम चैनल्स या रैंडम वीडियो के आधार पर कभी शेयर न खरीदें जो पैसे डबल करने का दावा करते हैं। ये खतरनाक जाल हैं।</li>
+                            <li><strong class="text-slate-950">धैर्य की ताकत:</strong> सच्ची वेल्थ दिनों या हफ़्तों में नहीं बनती। यह तब बनती है जब आप कंपाउंडिंग की ताकत के सहारे 5, 10 या 15 साल तक लगातार छोटी-छोटी रकम निवेश करते हैं।</li>
+                        </ul>`,
+                storyFooterText: "क्या इस ग्रोथ के पीछे का गणित देखना चाहते हैं?",
+                storyFooterLink: "वेल्थ कैलकुलेटर पर जाएं ➔",
+                calcTitle: "छोटे निवेश की जादुई ताकत देखें",
+                calcDesc: "शुरुआत करने के लिए आपको लाखों रुपयों की जरूरत नहीं है। देखें कि कैसे हर महीने की छोटी सी बचत लंबे समय में विशाल वेल्थ खड़ी कर सकती है।",
+                lblMonthly: "मासिक निवेश", lblPeriod: "समय अवधि", lblYearsUnit: "वर्ष", lblReturns: "अपेक्षित रिटर्न (प्रति वर्ष)",
+                outSaved: "कुल बचाए गए पैसे", outGained: "अनुमानित मुनाफा (ब्याज)", outTotal: "भविष्य की कुल वेल्थ",
+                calcTip: "💡 ध्यान से देखें कि समय के साथ, आपका कमाया हुआ मुनाफा आपके द्वारा बचाए गए असली कैश से भी बड़ा हो जाता है। इसी को कंपाउंडिंग का जादू कहते हैं!"
+            }
+        };
+
+        let currentLang = 'en';
+
+        function changeLanguage(lang) {
+            currentLang = lang;
+            const data = translations[lang];
+            
+            document.getElementById('nav-cta').innerText = data.navCta;
+            document.getElementById('hero-tag').innerText = data.heroTag;
+            document.getElementById('hero-title').innerHTML = data.heroTitle;
+            document.getElementById('hero-desc').innerText = data.heroDesc;
+            document.getElementById('btn-read-m1').innerText = data.btnReadM1;
+            document.getElementById('btn-try-calc').innerText = data.btnTryCalc;
+            document.getElementById('badge-1').innerText = data.badge1;
+            document.getElementById('badge-2').innerText = data.badge2;
+            document.getElementById('badge-3').innerText = data.badge3;
+            document.getElementById('roadmap-title').innerText = data.roadmapTitle;
+            document.getElementById('roadmap-desc').innerText = data.roadmapDesc;
+            document.getElementById('step1-tag').innerText = data.step1Tag;
+            document.getElementById('step1-title').innerText = data.step1Title;
+            document.getElementById('step1-desc').innerText = data.step1Desc;
+            document.getElementById('step2-tag').innerText = data.step2Tag;
+            document.getElementById('step2-title').innerText = data.step2Title;
+            document.getElementById('step2-desc').innerText = data.step2Desc;
+            document.getElementById('step3-tag').innerText = data.step3Tag;
+            document.getElementById('step3-title').innerText = data.step3Title;
+            document.getElementById('step3-desc').innerText = data.step3Desc;
+            document.getElementById('lbl-m1-header').innerText = data.lblM1Header;
+            document.getElementById('story-title').innerText = data.storyTitle;
+            document.getElementById('story-body').innerHTML = data.storyBody;
+            document.getElementById('lbl-m2-header').innerText = data.lblM2Header;
+            document.getElementById('m2-title').innerText = data.m2Title;
+            document.getElementById('m2-body').innerHTML = data.m2Body;
+            document.getElementById('lbl-m3-header').innerText = data.lblM3Header;
+            document.getElementById('m3-title').innerText = data.m3Title;
+            document.getElementById('m3-body').innerHTML = data.m3Body;
+            document.getElementById('story-footer-text').innerText = data.storyFooterText;
+            document.getElementById('story-footer-link').innerText = data.storyFooterLink;
+            document.getElementById('calc-title').innerText = data.calcTitle;
+            document.getElementById('calc-desc').innerText = data.calcDesc;
+            document.getElementById('lbl-monthly').innerText = data.lblMonthly;
+            document.getElementById('lbl-period').innerText = data.lblPeriod;
+            document.getElementById('lbl-years-unit').innerText = data.lblYearsUnit;
+            document.getElementById('lbl-returns').innerText = data.lblReturns;
+            document.getElementById('out-saved').innerText = data.outSaved;
+            document.getElementById('out-gained').innerText = data.outGained;
+            document.getElementById('out-total').innerText = data.outTotal;
+            document.getElementById('calc-tip').innerText = data.calcTip;
+
+            const btnEn = document.getElementById('btn-en');
+            const btnHi = document.getElementById('btn-hi');
+            if(lang === 'hi') {
+                btnHi.className = "px-3 py-1.5 rounded-md bg-white shadow-sm text-slate-800 cursor-pointer";
+                btnEn.className = "px-3 py-1.5 rounded-md text-slate-500 hover:text-slate-800 cursor-pointer";
+            } else {
+                btnEn.className = "px-3 py-1.5 rounded-md bg-white shadow-sm text-slate-800 cursor-pointer";
+                btnHi.className = "px-3 py-1.5 rounded-md text-slate-500 hover:text-slate-800 cursor-pointer";
+            }
+            calculateSIP();
+        }
+
+        // --- CALCULATOR LOGIC ENGINE ---
+        const monthlyAmtInput = document.getElementById('monthlyAmt');
+        const yearsInput = document.getElementById('years');
+        const returnRateInput = document.getElementById('returnRate');
+
+        const amountLabel = document.getElementById('amountLabel');
+        const yearsLabel = document.getElementById('yearsLabel');
+        const returnLabel = document.getElementById('returnLabel');
+
+        const investedOut = document.getElementById('investedOut');
+        const gainedOut = document.getElementById('gainedOut');
+        const totalOut = document.getElementById('totalOut');
+
+        // Advanced Indian numbering format function to handle Lakhs and Crores beautifully
+        function formatIndianCurrency(num) {
+            num = Math.round(num);
+            if (num >= 10000000) { // 1 Crore or above
+                let crores = (num / 10000000).toFixed(2);
+                return currentLang === 'hi' ? crores + " करोड़" : "₹" + crores + " Cr";
+            } else if (num >= 100000) { // 1 Lakh or above
+                let lakhs = (num / 100000).toFixed(2);
+                return currentLang === 'hi' ? lakhs + " लाख" : "₹" + lakhs + " Lakh";
+            }
+            return "₹" + num.toLocaleString('en-IN');
+        }
+
+        function calculateSIP() {
+            const P = parseFloat(monthlyAmtInput.value);
+            const years = parseInt(yearsInput.value);
+            const annualRate = parseFloat(returnRateInput.value);
+
+            amountLabel.innerText = P.toLocaleString('en-IN');
+            yearsLabel.innerText = years;
+            returnLabel.innerText = annualRate;
+
+            const n = years * 12; 
+            const i = (annualRate / 100) / 12; 
+
+            const totalWealth = P * ((Math.pow(1 + i, n) - 1) / i) * (1 + i);
+            const totalInvested = P * n;
+            const wealthGained = totalWealth - totalInvested;
+
+            investedOut.innerText = formatIndianCurrency(totalInvested);
+            gainedOut.innerText = formatIndianCurrency(wealthGained);
+            totalOut.innerText = formatIndianCurrency(totalWealth);
+        }
+
+        monthlyAmtInput.addEventListener('input', calculateSIP);
+        yearsInput.addEventListener('input', calculateSIP);
+        returnRateInput.addEventListener('input', calculateSIP);
+
+        calculateSIP();
+    </script>
+</body>
+</html>
